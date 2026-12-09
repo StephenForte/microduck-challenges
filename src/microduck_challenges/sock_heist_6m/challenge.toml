@@ -10,35 +10,35 @@ twist = "[vx: the speed the Arena times you at, 0 from the moment the giant star
 
 [recipe]                  # the first training, as is
 num_envs       = 4096
-max_iterations = 3000
-seed           = 42
+max_iterations = 4500
+seed           = 67
 
 [params.forward_reward]
 label = "Walk on green"
-value = 3.46428571428571
+value = 3.64285714285714
 min   = 0.5
 max   = 5.0
 
 [params.progress_reward]
 label = "Walk forward"
-value = 17.5
+value = 17.7460317460317
 min   = 0.0
 max   = 26.0
 
 [params.freeze_reward]
 label = "Freeze while watched"
-value = 4.71428571428571
+value = 4.5952380952381
 min   = 0.0
 max   = 6.0
 
 [params.upright_reward]
 label = "Stay upright"
-value = 2.0
+value = 1.92857142857143
 min   = 0.5
 max   = 5.0
 
 [params.step_reward]
 label = "Lift your feet"
-value = 3.0
+value = 3.07142857142857
 min   = 0.0
 max   = 6.0
